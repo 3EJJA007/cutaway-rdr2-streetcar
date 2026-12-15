@@ -1,0 +1,11 @@
+{
+  "duration": 11.2,
+  "film": 10.0,
+  "pills": ["flank", "exploded", "hero"],
+  "script": [
+    {"t": 2.5, "act": "flank"},
+    {"t": 5.0, "act": "exploded"},
+    {"t": 7.2, "act": "assemble"},
+    {"t": 8.3, "act": "hero"}
+  ]
+}

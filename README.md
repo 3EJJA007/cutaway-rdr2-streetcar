@@ -4,6 +4,24 @@ A Claude Code skill that turns one picture into a 3D object that takes itself ap
 
 Give Claude an image of a robotic animal, a machine or a device. It rebuilds it in three.js, every shell, gear and fang written as code, checks the build against the picture line by line, and films it: a cursor presses a button, that part comes apart under its own camera, then the whole object explodes and snaps back together.
 
+## Saint Denis Streetcar — Cornwall City Railway No. 42 (RDR2)
+
+Built in Three.js from a single reference photograph with 4K procedural signage (`CORNWALL CITY RAILWAY.`, `CITY OF SAINT DENIS`, `MELCHIOR AVE. TO CRESCENT ST.`), interactive orbit/zoom/pan + part-explosion sliders, a 60 fps 4K video render, and a synced procedural score.
+
+![Saint Denis Streetcar 3D Cutaway](docs/tram-demo.gif)
+
+| Photo-matched 3D Still | Cutaway Sequence Sheet |
+|---|---|
+| ![Cornwall City Railway No. 42](docs/tram-hero.png) | ![Cutaway sequence](docs/tram-sheet.png) |
+
+```bash
+node sims/build.mjs tram-demo          # cutaway-out/dist/tram-demo.html (interactive 3D + auto-tour)
+```
+
+---
+
+## Original Examples
+
 ![Theraphos TH-8 robotic tarantula](docs/tarantula.gif)
 
 | Serrasal PX-7 robotic piranha | Vespion VX-9 robotic wasp |
